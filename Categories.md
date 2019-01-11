@@ -1,7 +1,8 @@
 # Categories
-- [Live Streaming](Live-Streaming)
-- [Games](Games)
-- [Dating](Dating)
-- [Payments](Payments)
-- [MiniPrograms](MiniPrograms)
-- [Chat](Chat)
+- [[Live Streaming]]
+- [[Short Video]]
+- [[Games]]
+- [[Dating]]
+- [[Payments]]
+- [[MiniPrograms]]
+- [[Chat]]
